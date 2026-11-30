@@ -4,6 +4,10 @@ html{
     scroll-behavior: smooth;
 }
 
+body{
+    background-color: #9e1938;
+}
+
 * {
     top: 0;
     margin: 0;
@@ -126,7 +130,7 @@ html{
     margin: 15px;
     background-color:white;
     margin-bottom:25px;
-    padding:5px;
+    padding:1px;
     border-radius:15px;
     box-shadow:0 0 8px rgba(0,0,0,.15);
     background: linear-gradient(120deg, white, rgb(202, 176, 199), white, rgb(202, 176, 199), white);
@@ -159,16 +163,52 @@ html{
     transition: all 0.3s ease;
 }
 
-.aclaracion{
+.canciones{
     background-color: #9e1938;
     background: linear-gradient(145deg, #9e1938, #e74269, #9e1938);
 }
 
-.aclaracion h2{
-    text-align: center;
-    font-size: 50px;
+.canciones {
+    display: flex;
+    flex-direction: row;
+    justify-content: center;
+    align-items: center;
+    flex-wrap: wrap;
+    gap: 20px;
 }
 
-.aclaracion h1{
-    font-family: "Dancing Script", cursive;
+.cancion {
+    border: 5px solid #030303;
+    display: inline-flex;
+    flex-direction: column;
+    align-items: center;
+    gap: 4px;
+
+    border: 1px solid #f0d2d8;
+    border-radius: 999px;
+    padding: 5px 20px;
+
+    color: #8f3146;
+    background: #f5cbd2;
+
+    font-family: "DM Sans", sans-serif;
+    font-size: 15px;
+    text-decoration: none;
+
+    transition: all 0.5s ease;
+    margin-bottom: 15px;
+}
+
+.cancion:hover {
+    background: #f5cbd2;
+    transform: translateY(-3px);
+    box-shadow: 5 5px 15px rgba(143, 49, 70, 0.2);
+}
+
+.canciones h2{
+    text-align: center;
+    font-family: "Lobster Two", sans-serif;
+    margin-left: 15px;
+    margin-right: 15px;
+    margin-bottom: 20px;
 }
