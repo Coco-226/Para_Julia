@@ -1,0 +1,67 @@
+@import url('https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,300..700;1,300..700&family=Dancing+Script:wght@400..700&family=Libre+Baskerville:ital,wght@0,400..700;1,400..700&family=Lobster+Two:ital,wght@0,400;0,700;1,400;1,700&family=Playfair+Display:ital,wght@0,400..900;1,400..900&display=swap');
+
+htmlñ{
+    scroll-behavior: smooth;
+}
+
+* {
+    top: 0;
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+#titulo_fondo{
+    background-color: #f5cbd2;
+    box-sizing: border-box;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    text-align: center;
+    min-height: 100vh;
+}
+
+.titulo h1{
+    font-family: "Dancing Script", cursive;
+    font-optical-sizing: auto;
+    text-align: center;
+    margin-top: 100px;
+    font-size: 50px;
+}
+
+.titulo p{
+    font-family: "Cormorant Garamond", serif;
+    font-size: 18px;
+}
+
+.boton {
+    background-color: #9e1938;
+    color: white;
+
+    font-family: "Lobster Two", sans-serif;
+    font-size: 18px;
+    font-weight: 600;
+
+    padding: 15px 30px;
+    border: none;
+    border-radius: 50px;
+
+    cursor: pointer;
+
+    transition: all 0.3s ease;
+}
+
+.texto_1{
+    box-sizing: border-box;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    text-align: center;
+    min-height: 100vh;
+    background-color: #9e1938;
+}
+
+.texto_1 p{
+    font-family: "Libre Baskerville", serif;
+    text-align:  center;
+}
