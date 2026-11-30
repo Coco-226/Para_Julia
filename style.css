@@ -1,6 +1,6 @@
 @import url('https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,300..700;1,300..700&family=Dancing+Script:wght@400..700&family=Libre+Baskerville:ital,wght@0,400..700;1,400..700&family=Lobster+Two:ital,wght@0,400;0,700;1,400;1,700&family=Playfair+Display:ital,wght@0,400..900;1,400..900&display=swap');
 
-htmlñ{
+html{
     scroll-behavior: smooth;
 }
 
@@ -22,6 +22,7 @@ htmlñ{
 }
 
 .titulo h1{
+    margin: 15px;
     font-family: "Dancing Script", cursive;
     font-optical-sizing: auto;
     text-align: center;
@@ -30,6 +31,7 @@ htmlñ{
 }
 
 .titulo p{
+    margin: 15px;
     font-family: "Cormorant Garamond", serif;
     font-size: 18px;
 }
@@ -62,14 +64,85 @@ htmlñ{
 }
 
 .texto_1 p{
+    margin: 15px;
     font-size: 20px;
-    color: #f5cbd2;
+    color: #9e1938;
     font-family: "Libre Baskerville", serif;
     text-align:  center;
+    padding: 15px 15px;
+    border: none;
+    border-radius: 50px;
+    box-shadow: #9e1938;
 }
 
 .texto_1 h2{
-    font-size: 40px;
+    margin: 15px;
+    font-size: 30px;
     margin: 30px;
     font-family: "Lobster Two", sans-serif;
+}
+
+.parrafo1{
+    position: relative;
+    isolation: isolate;
+
+    background-color: #f5cbd2;
+    color: #9e1938;
+
+    font-family: "DM Sans", sans-serif;
+    font-size: 18px;
+
+    padding: 20px 25px;
+    border-radius: 20px;
+
+    text-align: center;
+    line-height: 1.6;
+}
+
+.parrafo1::before {
+    content: "";
+    position: absolute;
+    inset: -5px;
+    border-radius: 25px;
+
+    background: linear-gradient(135deg, #f5cbd2, #9e1938);
+
+    filter: blur(15px);
+    opacity: 0.8;
+    z-index: -1;
+}
+
+.carta{
+    margin: 15px;
+    background:white;
+    margin-bottom:25px;
+    padding:20px;
+    border-radius:8px;
+    box-shadow:0 0 8px rgba(0,0,0,.15);
+}
+
+.carta h2{
+    text-align: left;
+}
+
+.carta p{
+    font-family: "Libre Baskerville", serif;
+    text-align: left;
+}
+
+.boton2 {
+    background-color: #f5cbd2;
+    color: #9e1938;
+
+    font-family: "Lobster Two", sans-serif;
+    font-size: 18px;
+    font-weight: 600;
+
+    padding: 15px 30px;
+    border: none;
+    border-radius: 50px;
+
+    cursor: pointer;
+
+    transition: all 0.3s ease;
 }
