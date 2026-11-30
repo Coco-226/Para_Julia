@@ -67,7 +67,7 @@ html{
     min-height: 100vh;
     background-color: #9e1938;
 
-        background: linear-gradient(135deg, #9e1938, #f5cbd2 );
+    background: linear-gradient(135deg, #9e1938, #f5cbd2 );
 
     opacity: 1;
     z-index: -1;
@@ -115,7 +115,7 @@ html{
     inset: -5px;
     border-radius: 25px;
 
-    background: linear-gradient(135deg, #f5cbd2, #9e1938);
+    background: linear-gradient(180deg, #f5cbd2, #9e1938);
 
     filter: blur(15px);
     opacity: 0.8;
@@ -124,11 +124,13 @@ html{
 
 .carta{
     margin: 15px;
-    background:white;
+    background-color:white;
     margin-bottom:25px;
     padding:5px;
     border-radius:15px;
     box-shadow:0 0 8px rgba(0,0,0,.15);
+    background: linear-gradient(120deg, white, rgb(202, 176, 199), white, rgb(202, 176, 199), white);
+
 }
 
 .carta h2{
@@ -155,4 +157,18 @@ html{
     cursor: pointer;
 
     transition: all 0.3s ease;
+}
+
+.aclaracion{
+    background-color: #9e1938;
+    background: linear-gradient(145deg, #9e1938, #e74269, #9e1938);
+}
+
+.aclaracion h2{
+    text-align: center;
+    font-size: 50px;
+}
+
+.aclaracion h1{
+    font-family: "Dancing Script", cursive;
 }
