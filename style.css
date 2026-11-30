@@ -62,6 +62,14 @@ htmlñ{
 }
 
 .texto_1 p{
+    font-size: 20px;
+    color: #f5cbd2;
     font-family: "Libre Baskerville", serif;
     text-align:  center;
+}
+
+.texto_1 h2{
+    font-size: 40px;
+    margin: 30px;
+    font-family: "Lobster Two", sans-serif;
 }
